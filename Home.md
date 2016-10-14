@@ -5,7 +5,7 @@
 
 ## 版本历史
 
-- 点此[下载](ReleaseVersion)
+- [点此下载](ReleaseVersion)
 
 ## 操作文档：
 
