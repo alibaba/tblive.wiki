@@ -1,4 +1,5 @@
-## 千牛主播版本历史
+千牛主播版本历史
+====
 
 ### V2.02.00
 下载地址：http://download.taobaocdn.com/wangwang/tblive_(2.02.00).exe
