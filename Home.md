@@ -1,6 +1,12 @@
 千牛主播
 ====
 
+千牛主播tblive专注于PC上直播采集、推流的整体解决方案。
+
+## 版本历史
+
+- 点此[下载](ReleaseVersion)
+
 ## 操作文档：
 
 - [摄像机直播 - blackmagic](Live4Blackmagic)
