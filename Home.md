@@ -3,8 +3,13 @@
 
 ## 基本交互界面一览： 
 
+### 登陆
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/login_view.jpg)
+
+### 直播模式选择
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/live_mode_view.jpg)
+
+### 操作主界面
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/tblive_view.jpg)
 
 ## 操作文档：
