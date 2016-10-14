@@ -9,7 +9,7 @@
 
 ## 操作文档：
 
-1. [摄像机直播 - blackmagic](Live4Blackmagic)
-2. [摄像机直播 - upmost](Live4Upmost)
-3. [本地或线上视频做直播](Live4Media)
-4. [ppt直播](Live4PPT)
+- [摄像机直播 - blackmagic](Live4Blackmagic)
+- [摄像机直播 - upmost](Live4Upmost)
+- [本地或线上视频做直播](Live4Media)
+- [ppt直播](Live4PPT)
