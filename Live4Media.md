@@ -6,5 +6,8 @@
 
 ### 添加多媒体源
 
+- 本地视频
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/media_source_local.jpg)
+
+- 远端视频
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/media_source_net.jpg)
