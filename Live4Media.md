@@ -6,5 +6,5 @@
 
 ### 添加多媒体源
 
-![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/media_source_net.jpg)
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/media_source_local.jpg)
+![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/media_source_net.jpg)
