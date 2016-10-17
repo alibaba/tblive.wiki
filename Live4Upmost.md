@@ -5,7 +5,7 @@
 
 - 安装upmost采集卡驱动：http://yunpan.taobao.com/s/2jxSHnWT3L9
 - 安装音频驱动：http://yunpan.taobao.com/s/YdRiKkBEH
-
+- 准备 UPMOST MPB730 设备，SDI或HDMI连接线，USB3.0接口
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/upmost_view.png)
 
 ### 操作步骤
