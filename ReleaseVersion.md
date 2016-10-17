@@ -1,6 +1,13 @@
 千牛主播版本历史
 ====
 
+### V2.03.00
+下载地址：http://download.taobaocdn.com/wangwang/tblive_(2.03.00).exe
+
+1. 镜头tabbar支持删除、双击重命名、拖动排序镜头tab项
+2. 镜头tabbar支持镜头数增加到10个，宽度支持自适应
+3. 云转播支持展示待转播的视频预览
+
 ### V2.02.00
 下载地址：http://download.taobaocdn.com/wangwang/tblive_(2.02.00).exe
 
