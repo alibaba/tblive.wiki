@@ -2,6 +2,7 @@
 ====
 
 ### V2.03.00
+发布日期：2016-10-17
 下载地址：http://download.taobaocdn.com/wangwang/tblive_(2.03.00).exe
 
 1. 镜头tabbar支持删除、双击重命名、拖动排序镜头tab项
@@ -9,18 +10,21 @@
 3. 云转播支持展示待转播的视频预览
 
 ### V2.02.00
+发布日期：2016-10-10
 下载地址：http://download.taobaocdn.com/wangwang/tblive_(2.02.00).exe
 
 1. 修复使用blackmagic采集卡连接摄像机直播声音嘈杂的问题
 2. 优化添加第一个可见源时能自动适配屏幕
 
 ### V2.01.00
+发布日期：2016-09-26
 下载地址：http://download.taobaocdn.com/wangwang/tblive_(2.01.00).exe
 
 1. 修复长时间直播，页面登录状态丢失的问题
 2. 支持千牛云转播和推流直播模式
 
 ### V2.00.00
+发布日期：2016-09-07
 下载地址：http://download.taobaocdn.com/wangwang/tblive_(2.00.00).exe
 
 1. 全新的千牛主播界面，源控制，混音器
@@ -28,6 +32,7 @@
 3. 支持直播暂停通知
 
 ### V1.03.00
+发布日期：2016-06-22
 下载地址：http://download.taobaocdn.com/wangwang/tblive_(1.03.00).exe
 
 1. 支持登陆
