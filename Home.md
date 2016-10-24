@@ -10,6 +10,7 @@
 ## 操作文档：
 
 - [基本操作流程](LiveBasicOperation)
+- [网速测试](LiveSpeedTest)
 - [摄像机直播 - blackmagic](Live4Blackmagic)
 - [摄像机直播 - upmost](Live4Upmost)
 - [本地或线上视频做直播](Live4Media)
