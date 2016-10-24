@@ -1,6 +1,7 @@
+网速测试
+====
 
-
-### 高速的网络连接
+### 关于网络依赖
 
 - 要提供视频直播的服务，您需要一个高速的网络，而这个网络需要有相当稳定的上传速度。
 - 考虑到实时直播编码器输出的比特率会有波动，因此网络上传速率要大于上传的比特率数据。
@@ -16,4 +17,5 @@
 
 参考：输出分辨率和FPS 与 比特率的对照图
 
+![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/live_bitrate_ref.jpg)
 
