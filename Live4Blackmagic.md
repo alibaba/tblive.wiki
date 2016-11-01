@@ -3,7 +3,9 @@
 
 ### 准备
 
-- blackmagic驱动：http://yunpan.taobao.com/s/1rGXySi7Nau
+- blackmagic驱动：
+  - 10.8 http://yunpan.taobao.com/s/1pzTDRxNpMz
+  - 10.5 http://yunpan.taobao.com/s/1rGXySi7Nau
 - 准备［Blackmagic SDI］设备，SDI连接线，USB3.0接口线
 
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/blackmagic_view.jpg)
