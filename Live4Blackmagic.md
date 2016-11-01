@@ -3,7 +3,7 @@
 
 ### 准备
 
-- blackmagic驱动(选择一项下载即可)：
+- blackmagic驱动(选择一个版本下载即可)：
   - 10.8 http://yunpan.taobao.com/s/1pzTDRxNpMz
   - 10.5 http://yunpan.taobao.com/s/1rGXySi7Nau
 - 准备［Blackmagic SDI］设备，SDI连接线，USB3.0接口线
