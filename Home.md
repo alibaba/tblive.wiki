@@ -7,7 +7,7 @@
 
 - [点此下载](ReleaseVersion)
 
-## 操作文档：
+## 操作文档
 
 - [基本操作流程](LiveBasicOperation)
 - [网速测试](LiveSpeedTest)
@@ -15,8 +15,9 @@
 - [摄像机直播 - upmost](Live4Upmost)
 - [本地或线上视频做直播](Live4Media)
 - [ppt直播](Live4PPT)
+- [常见问题处理](LiveProblemSolving)
 
-## 基本交互界面一览： 
+## 基本交互界面一览
 
 ### 登陆
 ![](https://raw.githubusercontent.com/alibaba/tblive/master/docs/images/login_view.jpg)
