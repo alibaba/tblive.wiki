@@ -14,7 +14,6 @@
 - [摄像机直播 - upmost](Live4Upmost)
 - [本地或线上视频做直播](Live4Media)
 - [ppt直播](Live4PPT)
-- [常见问题处理](LiveProblemSolving)
 
 ## 基本交互界面一览
 
