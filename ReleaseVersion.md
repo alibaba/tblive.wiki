@@ -1,6 +1,18 @@
 千牛主播版本历史
 ====
 
+### V2.06.00
+> 发布日期：2016-12-28  
+> 下载地址：
+> Win: http://download.taobaocdn.com/wangwang/tblive_(2.06.00).exe
+> Mac: http://download.taobaocdn.com/wangwang/tblive_(2.06.00).dmg
+
+1. 支持Windows和Mac两个平台同步发布，并且功能完全一致
+2. 设置支持版本号展示
+3. 设置支持高级选项
+4. 支持音频混音器，可以提前或延后音频，来处理音画同步问题
+5. 优化终止按钮处理，自动检测和通知结束状态
+
 ### V2.05.00
 >
 发布日期：2016-10-31  
