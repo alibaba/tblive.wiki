@@ -3,8 +3,8 @@
 
 ### V2.06.00
 > 发布日期：2016-12-28  
-> 下载地址：
-> Win: http://download.taobaocdn.com/wangwang/tblive_(2.06.00).exe
+> 下载地址：  
+> Win: http://download.taobaocdn.com/wangwang/tblive_(2.06.00).exe  
 > Mac: http://download.taobaocdn.com/wangwang/tblive_(2.06.00).dmg
 
 1. 支持Windows和Mac两个平台同步发布，并且功能完全一致
